@@ -1,6 +1,6 @@
 # OGLINDA
 
-**Presentation page:** https://chiuta.github.io/OGLINDA/ (27 languages)
+**Presentation page:** https://chiuta.github.io/OGLINDA/ (27 languages) · **Interactive slides:** https://chiuta.github.io/OGLINDA/prezentare.html
 
 **Languages:** [en](README.md) · [ro](README.ro.md) · [fr](docs/i18n/README.fr.md) · [it](docs/i18n/README.it.md) · [es](docs/i18n/README.es.md) · [pt](docs/i18n/README.pt.md) · [de](docs/i18n/README.de.md) · [hu](docs/i18n/README.hu.md) · [uk](docs/i18n/README.uk.md) · [rmy](docs/i18n/README.rmy.md) · [tr](docs/i18n/README.tr.md) · [crh](docs/i18n/README.crh.md) · [ru](docs/i18n/README.ru.md) · [sr](docs/i18n/README.sr.md) · [sk](docs/i18n/README.sk.md) · [bg](docs/i18n/README.bg.md) · [hr](docs/i18n/README.hr.md) · [el](docs/i18n/README.el.md) · [yi](docs/i18n/README.yi.md) · [cs](docs/i18n/README.cs.md) · [pl](docs/i18n/README.pl.md) · [hy](docs/i18n/README.hy.md) · [rue](docs/i18n/README.rue.md) · [sq](docs/i18n/README.sq.md) · [mk](docs/i18n/README.mk.md) · [eo](docs/i18n/README.eo.md) · [la](docs/i18n/README.la.md)
 
