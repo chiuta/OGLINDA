@@ -1,0 +1,88 @@
+00|Matrica
+01|Vrste stranica
+02|Kompatibilnost
+03|Stvarni uređaji
+04|Pokretanje
+05|pogreške
+06|upozorenja
+07|bilješke
+08|ćelije
+09|stranice
+10|traži URL…
+11|sve
+12|samo s problemima
+13|emulirano (okvirno)
+14|nema snimke
+15|stranica
+16|predstavnika
+17|Problemi
+18|Značajka
+19|Nijedan uređaj nije povezan. Pokrenite „oglinda lan” i otvorite prikazanu adresu na telefonu, tabletu ili televizoru.
+20|u odnosu na konsenzus
+21|u odnosu na prethodno pokretanje
+22|Jedno uz drugo
+23|Klizač
+24|Treptanje
+25|Razlika
+26|Geometrija
+27|zatvori
+28|Pronađeni preglednici
+29|Preglednik nije pronađen. Navedite ga putem --browser-path chrome=/put/do/chrome
+30|Pretraživanje
+31|{n} stranica, {c} vrsta stranica, {r} predstavnika
+32|preskočeno (robots.txt)
+33|Javni poslužitelj bez ovlasti: ograničeni način (najviše {n} stranica, stanka ≥ 1 s). Za vlastito web-mjesto upotrijebite „oglinda claim” ili --authorized.
+34|{n} ćelija matrice ({b} preglednika × {g} skupina)
+35|matrica smanjena na {n} ćelija (--max-cells)
+36|Gotovo: {e} pogrešaka, {w} upozorenja, {i} bilješki
+37|Izvješće
+38|preglednik se nije pokrenuo: {e}
+39|pad: {e}
+40|navigacija nije uspjela: {e}
+41|stranica nije dovršila pokretanje (uvjet „ready” nije ispunjen u {s} s)
+42|snimka odrezana na {max} px (stranica je visoka {h} px)
+43|WebGL nije dostupan: getContext je vratio null
+44|vodoravno pomicanje (dokument {doc} px > prikaz {vw} px): {c}
+45|odrezan tekst: {x}
+46|{n} ciljeva za dodir manjih od 24 px: {x}
+47|slika se nije učitala: {x}
+48|font se nije učitao: {x}
+49|glavna dretva blokirana ili spora: {n} sličica/s
+50|dugi zadatak od {n} ms (sučelje blokirano)
+51|stranica gotovo nema teksta
+52|snimku nije moguće dekodirati: {e}
+53|snimka je jednobojna (prazna stranica?)
+54|prazan ili jednobojan canvas na ({x},{y}) {w}×{h}
+55|{n} elemenata s geometrijom različitom od konsenzusa (npr. {k} Δ{dx},{dy} {dw}×{dh})
+56|vizualna razlika od {p} % u odnosu na {ref}
+57|vizualna regresija od {p} % u odnosu na prethodno pokretanje
+58|konsenzus
+59|visina Δ {d} px
+60|nesiguran kontekst
+61|{b}: {s} selektora, {d} deklaracija, {a} API-ja, {y} provjera sintakse
+62|selektor
+63|deklaracija
+64|@-pravilo
+65|API
+66|JS sintaksa
+67|CSS
+68|pokretanje…
+69|slanje izvješća…
+70|gotovo ✓ ({ok}/{n} stranica). Neobavezno: pošaljite izvorne snimke.
+71|pogreška: {e}
+72|{id}  {n} stranica  {p}  predstavnici: {r}
+73|{n} stranica, {c} vrsta, {r} predstavnika; {s} preskočeno (robots.txt)
+74|Objavite točno ovaj tekst na {url} : {token} — zatim možete pokrenuti potpuno pretraživanje i LAN agenta za {origin}.
+75|LAN agent je pokrenut. Otvorite na uređaju koji testirate (ista mreža):\n{urls}\nPIN: {pin} · {n} stranica · izvješća idu u {dir} · zaustavljanje: Ctrl+C.
+76|prikaz
+77|shema boja
+78|način
+79|preglednici pronađeni na ovom uređaju
+80|otkriva stranice i grupira ih po vrsti
+81|matrica stranice × preglednici × prikazi × načini → izvješće
+82|ponovno stvara report.html iz pokretanja
+83|agent za stvarne uređaje u lokalnoj mreži
+84|dokaz vlasništva javne web-stranice
+85|što se ovdje može testirati i što instalirati za više
+86|samotest na lokalnoj probnoj stranici
+87|opcije za „run“ (nazivi opcija ostaju engleski):

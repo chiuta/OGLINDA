@@ -1,0 +1,88 @@
+00|Matritsa
+01|Soj-soj pajine
+02|Kompatibilnost
+03|Chache mashinji
+04|Pherdipe
+05|zorale
+06|phandle gindipe
+07|dikhle
+08|kutije
+09|pajine
+10|roda URL…
+11|sa
+12|numa le problemenca
+13|emulime (sar dikhel)
+14|naj fotografia
+15|pajine
+16|sikavne
+17|Problemi
+18|Ćhamipe
+19|Naj ni jek mashina phandlo. Startin «oglinda lan» taj putar i adresa so sikavel pe telefono, tabletsko vaj televizoro.
+20|sar o ekhipe mislinipe
+21|sar o palutno pherdipe
+22|Paše-paše
+23|Rotoski
+24|Phandlipe-putaripe
+25|Diferentsa
+26|Geometrija
+27|phand
+28|Arakhle browserija
+29|Naj arakhlo ni jek browseri. Del jek le --browser-path chrome=/drom/ko/chrome
+30|Premimaripe
+31|{n} pajine, {c} soj-soj pajine, {r} sikavne
+32|mukhle (robots.txt)
+33|Publiko host bi autorizatsiji: limitime modo (maksimum {n} pajine, ghes ≥ 1 s). Hasnaisar «oglinda claim» vaj --authorized pala ǵi tut ji sajt.
+34|{n} kutije ande matritsa ({b} browserija × {g} grupe)
+35|i matritsa cirdini ko {n} kutije (--max-cells)
+36|Gata: {e} zorale, {w} phandle gindipe, {i} dikhle
+37|Raporto
+38|o browseri na startisardja: {e}
+39|peli: {e}
+40|i navigatsija na mukhli: {e}
+41|i pajin na ćhinda o startipe (o «ready» na kerda ande {s} s)
+42|i fotografia ćhindi ko {max} px (i pajin si {h} px baro)
+43|WebGL naj: getContext dija null
+44|orizontalo cirdipe (dokumento {doc} px > viewport {vw} px): {c}
+45|ćhindo lil: {x}
+46|{n} tipitune thanora cikneder 24 px: {x}
+47|i fotografia na pherdi: {x}
+48|o font na pherdo: {x}
+49|o ekh o thread phandlo vaj mandro: {n} kadre/s
+50|baro buti {n} ms (o interfejso phandlo)
+51|i pajin ni ela lil
+52|i fotografia na šaj e dekodisardini: {e}
+53|i fotografia si jek ranga (kali pajin?)
+54|canvas kalo vaj jek ranga ko ({x},{y}) {w}×{h}
+55|{n} elementuri so si len aver geometrija katar o ekhipe (sar {k} Δ{dx},{dy} {dw}×{dh})
+56|dikhimaski diferentsa {p}% katar {ref}
+57|dikhimaski regresija {p}% katar o palutno pherdipe
+58|ekhipe mislinipe
+59|bariba Δ {d} px
+60|na sigurno kontekst
+61|{b}: {s} selektorija, {d} deklaratsiji, {a} API, {y} sintaksa
+62|selektori
+63|deklaratsija
+64|@-lav
+65|API
+66|JS sintaksa
+67|CSS
+68|startisarel pe…
+69|bičhavel o raporto…
+70|gata ✓ ({ok}/{n} pajine). Dolu so kames: bičhal nativ fotografije.
+71|zoralo: {e}
+72|{id}  {n} pajine  {p}  sikavne: {r}
+73|{n} pajine, {c} soj, {r} sikavne; {s} mukhle (robots.txt)
+74|Ćhiv sasto kava lil ko {url} : {token} — pale šaj startis pherdo premimaripe taj o LAN agento ko {origin}.
+75|LAN agento startisardo. Putar ko aparato so testis (ista mreža):\n{urls}\nPIN: {pin} · {n} pajine · o raporti džan ko {dir} · phand le Ctrl+C.
+76|viewport
+77|ranga
+78|modo
+79|browserija arakhle pe kava aparato
+80|rodel e pajine taj ćhidel len pa soj
+81|matritsa pajine × browserija × viewport × modo → raporto
+82|kerel nevo report.html katar jek pherdipe
+83|agento vaś čačipnaske aparatura ando lokalo mreža
+84|dovada kaj o sajt si tiro
+85|so šaj testines kate taj so te instalines te testines maj but
+86|korkoro test pe lokalo test sajt
+87|opcie vaś «run» (e anava e opciengere ačhon pe anglikano):

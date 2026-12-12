@@ -1,0 +1,88 @@
+00|Matrix
+01|Page types
+02|Compatibility
+03|Real devices
+04|Run
+05|errors
+06|warnings
+07|notes
+08|cells
+09|pages
+10|search URL…
+11|all
+12|only with issues
+13|emulated (indicative)
+14|no screenshot
+15|pages
+16|representatives
+17|Issues
+18|Feature
+19|No device connected. Start "oglinda lan" and open the printed address on a phone, tablet or TV.
+20|vs consensus
+21|vs previous run
+22|Side by side
+23|Swipe
+24|Blink
+25|Diff
+26|Geometry
+27|close
+28|Browsers found
+29|No browser found. Point to one with --browser-path chrome=/path/to/chrome
+30|Crawl
+31|{n} pages, {c} page types, {r} representatives
+32|skipped (robots.txt)
+33|Public host without authorization: limited mode (max {n} pages, delay ≥ 1 s). Use "oglinda claim" or --authorized for your own site.
+34|{n} matrix cells ({b} browsers × {g} groups)
+35|matrix reduced to {n} cells (--max-cells)
+36|Done: {e} errors, {w} warnings, {i} notes
+37|Report
+38|browser failed to start: {e}
+39|crash: {e}
+40|navigation failed: {e}
+41|page did not finish starting (the "ready" condition was not met within {s} s)
+42|screenshot cut at {max} px (page is {h} px tall)
+43|WebGL unavailable: getContext returned null
+44|horizontal scroll (document {doc} px > viewport {vw} px): {c}
+45|clipped text: {x}
+46|{n} touch targets smaller than 24 px: {x}
+47|image failed to load: {x}
+48|font failed to load: {x}
+49|main thread blocked or slow: {n} frames/s
+50|long task {n} ms (UI blocked)
+51|page has almost no text
+52|screenshot could not be decoded: {e}
+53|screenshot is a single colour (blank page?)
+54|canvas is blank or uniform at ({x},{y}) {w}×{h}
+55|{n} elements with geometry different from the consensus (e.g. {k} Δ{dx},{dy} {dw}×{dh})
+56|visual difference {p}% vs {ref}
+57|visual regression {p}% vs previous run
+58|consensus
+59|height Δ {d} px
+60|insecure context
+61|{b}: {s} selectors, {d} declarations, {a} APIs, {y} syntax checks
+62|selector
+63|declaration
+64|at-rule
+65|API
+66|JS syntax
+67|CSS
+68|starting…
+69|sending report…
+70|done ✓ ({ok}/{n} pages). Optional: send native screenshots.
+71|error: {e}
+72|{id}  {n} pages  {p}  representatives: {r}
+73|{n} pages, {c} types, {r} representatives; {s} skipped (robots.txt)
+74|Publish exactly this text at {url} : {token} — then you can run a full crawl and the LAN agent on {origin}.
+75|LAN agent started. Open on the device under test (same network):\n{urls}\nPIN: {pin} · {n} pages · reports go to {dir} · stop with Ctrl+C.
+76|viewport
+77|color scheme
+78|mode
+79|browsers found on this device
+80|discover pages and group them by type
+81|matrix pages × browsers × viewports × modes → report
+82|regenerate report.html from a run
+83|agent for real devices on the local network
+84|ownership proof for a public site
+85|what can be tested here, and what to install to test more
+86|self-test against a local fixture site
+87|run options (flag names stay in English):

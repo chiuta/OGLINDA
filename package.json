@@ -1,0 +1,29 @@
+{
+  "name": "oglinda",
+  "version": "0.1.0",
+  "description": "OGLINDA \u2014 clean-room, local-first cross-browser screenshot & compatibility tester (Browsershots-style, runs entirely on your own device).",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Alexio <alexio@trom.tf>",
+  "bin": {
+    "oglinda": "bin/oglinda.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "selftest": "node bin/oglinda.mjs selftest",
+    "test": "node tools/check-i18n.mjs && node test/mock-bidi.mjs && node test/mock-webdriver.mjs && node bin/oglinda.mjs selftest",
+    "test:bidi": "node test/mock-bidi.mjs",
+    "test:live": "node test/firefox-live.mjs && node test/modes-live.mjs && node test/webkit-live.mjs",
+    "doctor": "node bin/oglinda.mjs doctor"
+  },
+  "files": [
+    "bin",
+    "src",
+    "docs",
+    "README.md",
+    "README.ro.md",
+    "LICENSE"
+  ]
+}

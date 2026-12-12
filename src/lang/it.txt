@@ -1,0 +1,88 @@
+00|Matrice
+01|Tipi di pagina
+02|Compatibilità
+03|Dispositivi reali
+04|Esecuzione
+05|errori
+06|avvisi
+07|note
+08|celle
+09|pagine
+10|cerca URL…
+11|tutto
+12|solo con problemi
+13|emulato (indicativo)
+14|nessuno screenshot
+15|pagine
+16|rappresentative
+17|Problemi
+18|Funzionalità
+19|Nessun dispositivo collegato. Avvia «oglinda lan» e apri l’indirizzo mostrato su telefono, tablet o TV.
+20|rispetto al consenso
+21|rispetto all’esecuzione precedente
+22|Affiancato
+23|Cursore
+24|Lampeggio
+25|Differenza
+26|Geometria
+27|chiudi
+28|Browser trovati
+29|Nessun browser trovato. Indicane uno con --browser-path chrome=/percorso/di/chrome
+30|Scansione
+31|{n} pagine, {c} tipi di pagina, {r} rappresentative
+32|ignorate (robots.txt)
+33|Host pubblico senza autorizzazione: modalità limitata (max {n} pagine, pausa ≥ 1 s). Usa «oglinda claim» o --authorized per il tuo sito.
+34|{n} celle della matrice ({b} browser × {g} gruppi)
+35|matrice ridotta a {n} celle (--max-cells)
+36|Fatto: {e} errori, {w} avvisi, {i} note
+37|Rapporto
+38|il browser non si è avviato: {e}
+39|arresto anomalo: {e}
+40|navigazione non riuscita: {e}
+41|la pagina non ha finito di avviarsi (la condizione «ready» non è stata soddisfatta entro {s} s)
+42|screenshot tagliato a {max} px (la pagina è alta {h} px)
+43|WebGL non disponibile: getContext ha restituito null
+44|scorrimento orizzontale (documento {doc} px > viewport {vw} px): {c}
+45|testo tagliato: {x}
+46|{n} aree tattili inferiori a 24 px: {x}
+47|caricamento dell’immagine non riuscito: {x}
+48|caricamento del font non riuscito: {x}
+49|thread principale bloccato o lento: {n} fotogrammi/s
+50|attività lunga di {n} ms (interfaccia bloccata)
+51|la pagina contiene quasi nessun testo
+52|impossibile decodificare lo screenshot: {e}
+53|lo screenshot ha un solo colore (pagina vuota?)
+54|canvas vuoto o uniforme a ({x},{y}) {w}×{h}
+55|{n} elementi con geometria diversa dal consenso (es. {k} Δ{dx},{dy} {dw}×{dh})
+56|differenza visiva del {p}% rispetto a {ref}
+57|regressione visiva del {p}% rispetto all’esecuzione precedente
+58|consenso
+59|altezza Δ {d} px
+60|contesto non sicuro
+61|{b}: {s} selettori, {d} dichiarazioni, {a} API, {y} controlli di sintassi
+62|selettore
+63|dichiarazione
+64|@-regola
+65|API
+66|sintassi JS
+67|CSS
+68|avvio…
+69|invio del rapporto…
+70|fatto ✓ ({ok}/{n} pagine). Facoltativo: invia screenshot nativi.
+71|errore: {e}
+72|{id}  {n} pagine  {p}  rappresentative: {r}
+73|{n} pagine, {c} tipi, {r} rappresentative; {s} ignorate (robots.txt)
+74|Pubblica esattamente questo testo su {url} : {token} — poi potrai eseguire una scansione completa e l’agente LAN su {origin}.
+75|Agente LAN avviato. Apri sul dispositivo da testare (stessa rete):\n{urls}\nPIN: {pin} · {n} pagine · i rapporti vanno in {dir} · ferma con Ctrl+C.
+76|viewport
+77|schema colori
+78|modalità
+79|browser trovati su questo dispositivo
+80|scopre le pagine e le raggruppa per tipo
+81|matrice pagine × browser × viewport × modalità → rapporto
+82|rigenera report.html da un’esecuzione
+83|agente per dispositivi reali nella rete locale
+84|prova di proprietà di un sito pubblico
+85|cosa si può testare qui e cosa installare per testare di più
+86|autotest su un sito di prova locale
+87|opzioni di «run» (i nomi delle opzioni restano in inglese):

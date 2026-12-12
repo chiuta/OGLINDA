@@ -1,0 +1,88 @@
+00|Matrico
+01|Specoj de paĝoj
+02|Kongrueco
+03|Realaj aparatoj
+04|Rulo
+05|eraroj
+06|avertoj
+07|notoj
+08|ĉeloj
+09|paĝoj
+10|serĉi URL…
+11|ĉio
+12|nur kun problemoj
+13|imitita (proksimuma)
+14|sen ekrankopio
+15|paĝoj
+16|reprezentantoj
+17|Problemoj
+18|Funkcio
+19|Neniu aparato estas konektita. Lanĉu «oglinda lan» kaj malfermu la montritan adreson en telefono, tabulkomputilo aŭ televidilo.
+20|kompare kun la interkonsento
+21|kompare kun la antaŭa rulo
+22|Flanke de flanko
+23|Ŝovilo
+24|Palpebrumo
+25|Diferenco
+26|Geometrio
+27|fermi
+28|Trovitaj retumiloj
+29|Neniu retumilo troviĝis. Indiku unu per --browser-path chrome=/vojo/al/chrome
+30|Traserĉo
+31|{n} paĝoj, {c} specoj de paĝoj, {r} reprezentantoj
+32|preterlasitaj (robots.txt)
+33|Publika gastiganto sen rajtigo: limigita reĝimo (maksimume {n} paĝoj, paŭzo ≥ 1 s). Por via propra retejo uzu «oglinda claim» aŭ --authorized.
+34|{n} ĉeloj de la matrico ({b} retumiloj × {g} grupoj)
+35|la matrico malpliiĝis ĝis {n} ĉeloj (--max-cells)
+36|Preta: {e} eraroj, {w} avertoj, {i} notoj
+37|Raporto
+38|la retumilo ne ekis: {e}
+39|paneo: {e}
+40|la navigado malsukcesis: {e}
+41|la paĝo ne finis ekiĝi (la kondiĉo «ready» ne plenumiĝis en {s} s)
+42|la ekrankopio estis tranĉita je {max} px (la paĝo estas {h} px alta)
+43|WebGL ne disponeblas: getContext liveris null
+44|horizontala rulumado (dokumento {doc} px > rigardujo {vw} px): {c}
+45|tranĉita teksto: {x}
+46|{n} tuŝceloj pli malgrandaj ol 24 px: {x}
+47|la bildo ne ŝargiĝis: {x}
+48|la tiparo ne ŝargiĝis: {x}
+49|la ĉefa fadeno estas blokita aŭ malrapida: {n} kadroj/s
+50|longa tasko de {n} ms (la interfaco blokita)
+51|la paĝo havas preskaŭ neniun tekston
+52|la ekrankopio ne dekodiĝis: {e}
+53|la ekrankopio estas unukolora (malplena paĝo?)
+54|malplena aŭ unukolora canvas ĉe ({x},{y}) {w}×{h}
+55|{n} elementoj kun geometrio malsama ol la interkonsento (ekz. {k} Δ{dx},{dy} {dw}×{dh})
+56|vida diferenco de {p}% kompare kun {ref}
+57|vida regreso de {p}% kompare kun la antaŭa rulo
+58|interkonsento
+59|alto Δ {d} px
+60|nesekura kunteksto
+61|{b}: {s} elektiloj, {d} deklaroj, {a} API-oj, {y} kontroloj de sintakso
+62|elektilo
+63|deklaro
+64|@-regulo
+65|API
+66|JS-sintakso
+67|CSS
+68|ekado…
+69|sendado de la raporto…
+70|preta ✓ ({ok}/{n} paĝoj). Laŭvole: sendu denaskajn ekrankopiojn.
+71|eraro: {e}
+72|{id}  {n} paĝoj  {p}  reprezentantoj: {r}
+73|{n} paĝoj, {c} specoj, {r} reprezentantoj; {s} preterlasitaj (robots.txt)
+74|Publikigu ĝuste ĉi tiun tekston ĉe {url} : {token} — poste vi povas lanĉi plenan traserĉon kaj la LAN-agenton por {origin}.
+75|La LAN-agento ekis. Malfermu en la testata aparato (sama reto):\n{urls}\nPIN: {pin} · {n} paĝoj · raportoj iras al {dir} · haltigu per Ctrl+C.
+76|rigardujo
+77|kolorskemo
+78|reĝimo
+79|retumiloj trovitaj en ĉi tiu aparato
+80|malkovras paĝojn kaj grupigas ilin laŭ speco
+81|matrico paĝoj × retumiloj × rigardujoj × reĝimoj → raporto
+82|rekreas report.html el rulo
+83|agento por realaj aparatoj en la loka reto
+84|pruvo de posedo de publika retejo
+85|kio testeblas ĉi tie kaj kion instali por pli
+86|mem-testo sur loka testa retejo
+87|opcioj de «run» (la nomoj de opcioj restas anglaj):

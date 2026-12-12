@@ -1,0 +1,88 @@
+00|Matrice
+01|Tipuri de pagini
+02|Compatibilitate
+03|Dispozitive reale
+04|Execuție
+05|erori
+06|avertismente
+07|note
+08|celule
+09|pagini
+10|caută URL…
+11|toate
+12|doar cu probleme
+13|emulat (indicativ)
+14|fără captură
+15|pagini
+16|reprezentante
+17|Probleme
+18|Funcționalitate
+19|Niciun dispozitiv conectat. Pornește „oglinda lan” și deschide adresa afișată pe telefon, tabletă sau TV.
+20|față de consens
+21|față de rularea anterioară
+22|Alăturat
+23|Glisor
+24|Clipire
+25|Diferență
+26|Geometrie
+27|închide
+28|Browsere găsite
+29|Niciun browser găsit. Indică unul cu --browser-path chrome=/cale/către/chrome
+30|Crawl
+31|{n} pagini, {c} tipuri de pagină, {r} reprezentative
+32|ignorate (robots.txt)
+33|Gazdă publică fără autorizare: mod limitat (max {n} pagini, pauză ≥ 1 s). Folosește „oglinda claim” sau --authorized pentru site-ul tău.
+34|{n} celule în matrice ({b} browsere × {g} grupuri)
+35|matricea a fost redusă la {n} celule (--max-cells)
+36|Gata: {e} erori, {w} avertismente, {i} note
+37|Raport
+38|browserul nu a pornit: {e}
+39|cădere: {e}
+40|navigarea a eșuat: {e}
+41|pagina nu a terminat pornirea (condiția „ready” nu s-a îndeplinit în {s} s)
+42|captură tăiată la {max} px (pagina are {h} px)
+43|WebGL indisponibil: getContext a returnat null
+44|scroll orizontal (document {doc} px > viewport {vw} px): {c}
+45|text tăiat: {x}
+46|{n} ținte tactile mai mici de 24 px: {x}
+47|imaginea nu s-a încărcat: {x}
+48|fontul nu s-a încărcat: {x}
+49|fir principal blocat sau lent: {n} cadre/s
+50|sarcină lungă de {n} ms (interfață blocată)
+51|pagina are aproape zero text
+52|captura nu a putut fi decodată: {e}
+53|captura are o singură culoare (pagină goală?)
+54|canvas gol sau uniform la ({x},{y}) {w}×{h}
+55|{n} elemente cu geometrie diferită de consens (ex. {k} Δ{dx},{dy} {dw}×{dh})
+56|diferență vizuală {p}% față de {ref}
+57|regresie vizuală {p}% față de rularea anterioară
+58|consens
+59|înălțime Δ {d} px
+60|context nesecurizat
+61|{b}: {s} selectori, {d} declarații, {a} API-uri, {y} verificări de sintaxă
+62|selector
+63|declarație
+64|@-regulă
+65|API
+66|sintaxă JS
+67|CSS
+68|pornesc…
+69|trimit raportul…
+70|gata ✓ ({ok}/{n} pagini). Opțional: trimite capturi native.
+71|eroare: {e}
+72|{id}  {n} pagini  {p}  reprezentante: {r}
+73|{n} pagini, {c} tipuri, {r} reprezentative; {s} ignorate (robots.txt)
+74|Publică exact acest text la {url} : {token} — apoi poți rula crawl complet și agentul LAN pe {origin}.
+75|Agent LAN pornit. Deschide pe dispozitivul testat (aceeași rețea):\n{urls}\nPIN: {pin} · {n} pagini · rapoartele ajung în {dir} · oprești cu Ctrl+C.
+76|viewport
+77|schemă de culori
+78|mod
+79|browserele găsite pe acest dispozitiv
+80|descoperă paginile și le grupează pe tipuri
+81|matrice pagini × browsere × viewporturi × moduri → raport
+82|regenerează report.html dintr-o rulare
+83|agent pentru dispozitive reale din rețeaua locală
+84|dovada proprietății unui site public
+85|ce se poate testa aici și ce să instalezi ca să testezi mai mult
+86|autotest pe un site-fixture local
+87|opțiuni pentru run (numele opțiunilor rămân în engleză):

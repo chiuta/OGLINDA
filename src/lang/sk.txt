@@ -1,0 +1,88 @@
+00|Matica
+01|Typy stránok
+02|Kompatibilita
+03|Skutočné zariadenia
+04|Spustenie
+05|chyby
+06|upozornenia
+07|poznámky
+08|bunky
+09|stránky
+10|hľadať URL…
+11|všetko
+12|iba s problémami
+13|emulované (orientačne)
+14|bez snímky
+15|stránok
+16|reprezentantov
+17|Problémy
+18|Funkcia
+19|Nie je pripojené žiadne zariadenie. Spustite „oglinda lan“ a otvorte zobrazenú adresu v telefóne, tablete alebo televízore.
+20|voči konsenzu
+21|voči predchádzajúcemu spusteniu
+22|Vedľa seba
+23|Posuvník
+24|Blikanie
+25|Rozdiel
+26|Geometria
+27|zavrieť
+28|Nájdené prehliadače
+29|Nenašiel sa žiadny prehliadač. Zadajte ho cez --browser-path chrome=/cesta/k/chrome
+30|Prehľadávanie
+31|{n} stránok, {c} typov stránok, {r} reprezentantov
+32|preskočené (robots.txt)
+33|Verejný hostiteľ bez oprávnenia: obmedzený režim (max. {n} stránok, pauza ≥ 1 s). Pre vlastný web použite „oglinda claim“ alebo --authorized.
+34|{n} buniek matice ({b} prehliadačov × {g} skupín)
+35|matica zredukovaná na {n} buniek (--max-cells)
+36|Hotovo: {e} chýb, {w} upozornení, {i} poznámok
+37|Správa
+38|prehliadač sa nespustil: {e}
+39|pád: {e}
+40|navigácia zlyhala: {e}
+41|stránka nedokončila štart (podmienka „ready“ nebola splnená do {s} s)
+42|snímka orezaná na {max} px (stránka má výšku {h} px)
+43|WebGL nie je k dispozícii: getContext vrátil null
+44|horizontálne posúvanie (dokument {doc} px > okno {vw} px): {c}
+45|orezaný text: {x}
+46|{n} dotykových cieľov menších ako 24 px: {x}
+47|obrázok sa nepodarilo načítať: {x}
+48|písmo sa nepodarilo načítať: {x}
+49|hlavné vlákno je blokované alebo pomalé: {n} snímok/s
+50|dlhá úloha {n} ms (rozhranie blokované)
+51|stránka takmer nemá text
+52|snímku sa nepodarilo dekódovať: {e}
+53|snímka je jednofarebná (prázdna stránka?)
+54|prázdny alebo jednofarebný canvas na ({x},{y}) {w}×{h}
+55|{n} prvkov s geometriou odlišnou od konsenzu (napr. {k} Δ{dx},{dy} {dw}×{dh})
+56|vizuálny rozdiel {p} % oproti {ref}
+57|vizuálna regresia {p} % oproti predchádzajúcemu spusteniu
+58|konsenzus
+59|výška Δ {d} px
+60|nezabezpečený kontext
+61|{b}: {s} selektorov, {d} deklarácií, {a} API, {y} kontrol syntaxe
+62|selektor
+63|deklarácia
+64|@-pravidlo
+65|API
+66|syntax JS
+67|CSS
+68|spúšťa sa…
+69|odosiela sa správa…
+70|hotovo ✓ ({ok}/{n} stránok). Voliteľné: odošlite natívne snímky.
+71|chyba: {e}
+72|{id}  {n} stránok  {p}  reprezentanti: {r}
+73|{n} stránok, {c} typov, {r} reprezentantov; {s} preskočených (robots.txt)
+74|Zverejnite presne tento text na {url} : {token} — potom môžete spustiť úplné prehľadávanie a LAN agenta pre {origin}.
+75|LAN agent bol spustený. Otvorte na testovanom zariadení (rovnaká sieť):\n{urls}\nPIN: {pin} · {n} stránok · správy sa ukladajú do {dir} · zastavenie: Ctrl+C.
+76|okno
+77|farebná schéma
+78|režim
+79|prehliadače nájdené v tomto zariadení
+80|objaví stránky a zoskupí ich podľa typu
+81|matica stránky × prehliadače × okná × režimy → správa
+82|znovu vytvorí report.html z behu
+83|agent pre skutočné zariadenia v lokálnej sieti
+84|dôkaz vlastníctva verejného webu
+85|čo sa tu dá testovať a čo nainštalovať pre viac
+86|autotest na lokálnom testovacom webe
+87|voľby pre „run“ (názvy volieb zostávajú anglicky):

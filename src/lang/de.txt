@@ -1,0 +1,88 @@
+00|Matrix
+01|Seitentypen
+02|Kompatibilität
+03|Echte Geräte
+04|Lauf
+05|Fehler
+06|Warnungen
+07|Hinweise
+08|Zellen
+09|Seiten
+10|URL suchen…
+11|alle
+12|nur mit Problemen
+13|emuliert (Näherung)
+14|kein Screenshot
+15|Seiten
+16|Stellvertreter
+17|Probleme
+18|Funktion
+19|Kein Gerät verbunden. Starten Sie „oglinda lan“ und öffnen Sie die angezeigte Adresse auf Smartphone, Tablet oder Fernseher.
+20|gegenüber dem Konsens
+21|gegenüber dem vorherigen Lauf
+22|Nebeneinander
+23|Schieberegler
+24|Blinken
+25|Unterschied
+26|Geometrie
+27|schließen
+28|Gefundene Browser
+29|Kein Browser gefunden. Geben Sie einen an mit --browser-path chrome=/pfad/zu/chrome
+30|Crawl
+31|{n} Seiten, {c} Seitentypen, {r} Stellvertreter
+32|übersprungen (robots.txt)
+33|Öffentlicher Host ohne Autorisierung: eingeschränkter Modus (max. {n} Seiten, Pause ≥ 1 s). Nutzen Sie „oglinda claim“ oder --authorized für Ihre eigene Website.
+34|{n} Matrixzellen ({b} Browser × {g} Gruppen)
+35|Matrix auf {n} Zellen reduziert (--max-cells)
+36|Fertig: {e} Fehler, {w} Warnungen, {i} Hinweise
+37|Bericht
+38|Browser konnte nicht gestartet werden: {e}
+39|Absturz: {e}
+40|Navigation fehlgeschlagen: {e}
+41|Seite hat den Start nicht abgeschlossen (Bedingung „ready“ nicht innerhalb von {s} s erfüllt)
+42|Screenshot bei {max} px abgeschnitten (Seite ist {h} px hoch)
+43|WebGL nicht verfügbar: getContext lieferte null
+44|horizontales Scrollen (Dokument {doc} px > Viewport {vw} px): {c}
+45|abgeschnittener Text: {x}
+46|{n} Touch-Ziele kleiner als 24 px: {x}
+47|Bild konnte nicht geladen werden: {x}
+48|Schrift konnte nicht geladen werden: {x}
+49|Haupt-Thread blockiert oder langsam: {n} Bilder/s
+50|lange Aufgabe von {n} ms (Oberfläche blockiert)
+51|die Seite enthält fast keinen Text
+52|Screenshot konnte nicht dekodiert werden: {e}
+53|Screenshot hat nur eine Farbe (leere Seite?)
+54|Canvas leer oder einfarbig bei ({x},{y}) {w}×{h}
+55|{n} Elemente mit anderer Geometrie als der Konsens (z. B. {k} Δ{dx},{dy} {dw}×{dh})
+56|visuelle Abweichung von {p} % gegenüber {ref}
+57|visuelle Regression von {p} % gegenüber dem vorherigen Lauf
+58|Konsens
+59|Höhe Δ {d} px
+60|unsicherer Kontext
+61|{b}: {s} Selektoren, {d} Deklarationen, {a} APIs, {y} Syntaxprüfungen
+62|Selektor
+63|Deklaration
+64|@-Regel
+65|API
+66|JS-Syntax
+67|CSS
+68|Start…
+69|Bericht wird gesendet…
+70|fertig ✓ ({ok}/{n} Seiten). Optional: native Screenshots senden.
+71|Fehler: {e}
+72|{id}  {n} Seiten  {p}  Stellvertreter: {r}
+73|{n} Seiten, {c} Typen, {r} Stellvertreter; {s} übersprungen (robots.txt)
+74|Veröffentlichen Sie genau diesen Text unter {url} : {token} — danach können Sie einen vollständigen Crawl und den LAN-Agenten für {origin} starten.
+75|LAN-Agent gestartet. Öffnen Sie auf dem zu testenden Gerät (gleiches Netzwerk):\n{urls}\nPIN: {pin} · {n} Seiten · Berichte landen in {dir} · Beenden mit Strg+C.
+76|Viewport
+77|Farbschema
+78|Modus
+79|auf diesem Gerät gefundene Browser
+80|Seiten entdecken und nach Typ gruppieren
+81|Matrix Seiten × Browser × Viewports × Modi → Bericht
+82|report.html aus einem Lauf neu erzeugen
+83|Agent für echte Geräte im lokalen Netz
+84|Eigentumsnachweis für eine öffentliche Website
+85|was hier getestet werden kann und was man installieren sollte
+86|Selbsttest gegen eine lokale Testseite
+87|Optionen für „run“ (Optionsnamen bleiben englisch):

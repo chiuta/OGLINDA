@@ -1,0 +1,88 @@
+00|Matrica
+01|Llojet e faqeve
+02|Përputhshmëria
+03|Pajisje të vërteta
+04|Ekzekutimi
+05|gabime
+06|paralajmërime
+07|shënime
+08|qeliza
+09|faqe
+10|kërko URL…
+11|të gjitha
+12|vetëm me probleme
+13|i emuluar (orientues)
+14|pa pamje ekrani
+15|faqe
+16|përfaqësues
+17|Probleme
+18|Veçoria
+19|Asnjë pajisje e lidhur. Nisni «oglinda lan» dhe hapni adresën e shfaqur në telefon, tablet ose televizor.
+20|kundrejt konsensusit
+21|kundrejt ekzekutimit të mëparshëm
+22|Krah për krah
+23|Rrëshqitës
+24|Pulsim
+25|Ndryshimi
+26|Gjeometria
+27|mbyll
+28|Shfletuesit e gjetur
+29|Nuk u gjet asnjë shfletues. Tregoni një me --browser-path chrome=/rruga/drejt/chrome
+30|Kërkimi
+31|{n} faqe, {c} lloje faqesh, {r} përfaqësues
+32|u anashkaluan (robots.txt)
+33|Host publik pa autorizim: mënyrë e kufizuar (maks. {n} faqe, pauzë ≥ 1 s). Për faqen tuaj përdorni «oglinda claim» ose --authorized.
+34|{n} qeliza të matricës ({b} shfletues × {g} grupe)
+35|matrica u zvogëlua në {n} qeliza (--max-cells)
+36|U krye: {e} gabime, {w} paralajmërime, {i} shënime
+37|Raporti
+38|shfletuesi nuk u nis: {e}
+39|rrëzim: {e}
+40|navigimi dështoi: {e}
+41|faqja nuk e përfundoi nisjen (kushti «ready» nuk u plotësua për {s} s)
+42|pamja e ekranit u pre në {max} px (faqja është {h} px e lartë)
+43|WebGL nuk është i disponueshëm: getContext ktheu null
+44|lëvizje horizontale (dokumenti {doc} px > dritarja {vw} px): {c}
+45|tekst i prerë: {x}
+46|{n} objektiva prekjeje më të vegjël se 24 px: {x}
+47|imazhi nuk u ngarkua: {x}
+48|shkronjat nuk u ngarkuan: {x}
+49|fija kryesore e bllokuar ose e ngadaltë: {n} kuadro/s
+50|detyrë e gjatë {n} ms (ndërfaqja e bllokuar)
+51|faqja gati nuk ka tekst
+52|pamja e ekranit nuk u dekodua: {e}
+53|pamja e ekranit është njëngjyrëshe (faqe e zbrazët?)
+54|canvas i zbrazët ose njëngjyrësh te ({x},{y}) {w}×{h}
+55|{n} elemente me gjeometri të ndryshme nga konsensusi (p.sh. {k} Δ{dx},{dy} {dw}×{dh})
+56|ndryshim pamor {p}% kundrejt {ref}
+57|regresion pamor {p}% kundrejt ekzekutimit të mëparshëm
+58|konsensus
+59|lartësia Δ {d} px
+60|kontekst i pasigurt
+61|{b}: {s} përzgjedhës, {d} deklarime, {a} API, {y} kontrolle sintakse
+62|përzgjedhës
+63|deklarim
+64|@-rregull
+65|API
+66|sintaksa JS
+67|CSS
+68|duke nisur…
+69|duke dërguar raportin…
+70|u krye ✓ ({ok}/{n} faqe). Opsionale: dërgoni pamje ekrani vendase.
+71|gabim: {e}
+72|{id}  {n} faqe  {p}  përfaqësues: {r}
+73|{n} faqe, {c} lloje, {r} përfaqësues; {s} u anashkaluan (robots.txt)
+74|Publikoni pikërisht këtë tekst te {url} : {token} — pastaj mund të nisni kërkimin e plotë dhe agjentin LAN për {origin}.
+75|Agjenti LAN u nis. Hapeni në pajisjen që testohet (e njëjta rrjet):\n{urls}\nPIN: {pin} · {n} faqe · raportet ruhen në {dir} · ndalo me Ctrl+C.
+76|dritarja
+77|skema e ngjyrave
+78|mënyra
+79|shfletuesit e gjetur në këtë pajisje
+80|zbulon faqet dhe i grupon sipas llojit
+81|matrica faqe × shfletues × dritare × mënyra → raport
+82|rikrijon report.html nga një ekzekutim
+83|agjent për pajisje të vërteta në rrjetin lokal
+84|provë pronësie për një sajt publik
+85|çfarë mund të testohet këtu dhe çfarë të instalohet për më shumë
+86|vetëtest në një sajt testues lokal
+87|opsionet e «run» (emrat e opsioneve mbeten anglisht):

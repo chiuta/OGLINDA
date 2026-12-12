@@ -1,0 +1,23 @@
+name: CI
+on: [push, pull_request]
+jobs:
+  selftest:
+    # Only the bundled local fixture (127.0.0.1) is ever tested here: no third-party sites, no hosted service.
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 24 }
+      - name: Install Chrome
+        uses: browser-actions/setup-chrome@v1
+      - run: node bin/oglinda.mjs selftest
+      - run: node test/mock-bidi.mjs
+      - run: node test/modes-live.mjs
+      - run: node test/mock-webdriver.mjs
+      - name: Real engines (Firefox + WebKitGTK)
+        run: |
+          sudo apt-get update && sudo apt-get install -y webkit2gtk-driver xvfb firefox || true
+          xvfb-run -a node test/firefox-live.mjs
+          xvfb-run -a node test/modes-live.mjs
+          xvfb-run -a node test/webkit-live.mjs
+      - run: node bin/oglinda.mjs doctor

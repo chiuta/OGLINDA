@@ -1,0 +1,88 @@
+00|Matris
+01|Sayfa türleri
+02|Uyumluluk
+03|Gerçek cihazlar
+04|Çalıştırma
+05|hata
+06|uyarı
+07|not
+08|hücre
+09|sayfa
+10|URL ara…
+11|tümü
+12|yalnızca sorunlular
+13|öykünülmüş (yaklaşık)
+14|ekran görüntüsü yok
+15|sayfa
+16|temsilci
+17|Sorunlar
+18|Özellik
+19|Bağlı cihaz yok. «oglinda lan» komutunu başlatın ve gösterilen adresi telefonda, tablette veya televizyonda açın.
+20|uzlaşıya göre
+21|önceki çalıştırmaya göre
+22|Yan yana
+23|Kaydırıcı
+24|Yanıp sönme
+25|Fark
+26|Geometri
+27|kapat
+28|Bulunan tarayıcılar
+29|Tarayıcı bulunamadı. --browser-path chrome=/yol/chrome ile bir tane belirtin
+30|Tarama
+31|{n} sayfa, {c} sayfa türü, {r} temsilci
+32|atlandı (robots.txt)
+33|Yetkisiz genel sunucu: sınırlı mod (en fazla {n} sayfa, bekleme ≥ 1 sn). Kendi siteniz için «oglinda claim» veya --authorized kullanın.
+34|{n} matris hücresi ({b} tarayıcı × {g} grup)
+35|matris {n} hücreye indirildi (--max-cells)
+36|Bitti: {e} hata, {w} uyarı, {i} not
+37|Rapor
+38|tarayıcı başlatılamadı: {e}
+39|çökme: {e}
+40|gezinme başarısız: {e}
+41|sayfa başlatmayı tamamlamadı («ready» koşulu {s} sn içinde sağlanmadı)
+42|ekran görüntüsü {max} px’te kesildi (sayfa yüksekliği {h} px)
+43|WebGL kullanılamıyor: getContext null döndürdü
+44|yatay kaydırma (belge {doc} px > görünüm alanı {vw} px): {c}
+45|kesilmiş metin: {x}
+46|24 px’ten küçük {n} dokunma hedefi: {x}
+47|görsel yüklenemedi: {x}
+48|yazı tipi yüklenemedi: {x}
+49|ana iş parçacığı engellendi veya yavaş: {n} kare/sn
+50|{n} ms uzun görev (arayüz engellendi)
+51|sayfada neredeyse hiç metin yok
+52|ekran görüntüsü çözülemedi: {e}
+53|ekran görüntüsü tek renkli (boş sayfa?)
+54|({x},{y}) konumunda boş veya tek renkli canvas {w}×{h}
+55|geometrisi uzlaşıdan farklı {n} öğe (ör. {k} Δ{dx},{dy} {dw}×{dh})
+56|{ref} ile karşılaştırıldığında %{p} görsel fark
+57|önceki çalıştırmaya göre %{p} görsel gerileme
+58|uzlaşı
+59|yükseklik Δ {d} px
+60|güvenli olmayan bağlam
+61|{b}: {s} seçici, {d} bildirim, {a} API, {y} sözdizimi denetimi
+62|seçici
+63|bildirim
+64|@-kuralı
+65|API
+66|JS sözdizimi
+67|CSS
+68|başlıyor…
+69|rapor gönderiliyor…
+70|bitti ✓ ({ok}/{n} sayfa). İsteğe bağlı: yerel ekran görüntüleri gönderin.
+71|hata: {e}
+72|{id}  {n} sayfa  {p}  temsilciler: {r}
+73|{n} sayfa, {c} tür, {r} temsilci; {s} atlandı (robots.txt)
+74|Bu metni tam olarak {url} adresinde yayımlayın : {token} — ardından {origin} için tam tarama ve LAN aracısını çalıştırabilirsiniz.
+75|LAN aracısı başlatıldı. Test edilecek cihazda açın (aynı ağ):\n{urls}\nPIN: {pin} · {n} sayfa · raporlar {dir} içine yazılır · Ctrl+C ile durdurun.
+76|görünüm alanı
+77|renk şeması
+78|mod
+79|bu cihazda bulunan tarayıcılar
+80|sayfaları keşfeder ve türe göre gruplar
+81|matris sayfalar × tarayıcılar × görünüm alanları × modlar → rapor
+82|bir çalıştırmadan report.html'i yeniden üretir
+83|yerel ağdaki gerçek cihazlar için aracı
+84|herkese açık bir sitenin sahiplik kanıtı
+85|burada nelerin test edilebildiği ve daha fazlası için ne kurulacağı
+86|yerel test sitesinde kendi kendine sınama
+87|«run» seçenekleri (seçenek adları İngilizce kalır):

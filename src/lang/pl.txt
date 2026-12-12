@@ -1,0 +1,88 @@
+00|Macierz
+01|Typy stron
+02|Zgodność
+03|Prawdziwe urządzenia
+04|Przebieg
+05|błędy
+06|ostrzeżenia
+07|uwagi
+08|komórki
+09|strony
+10|szukaj URL…
+11|wszystko
+12|tylko z problemami
+13|emulowane (orientacyjnie)
+14|brak zrzutu
+15|stron
+16|reprezentantów
+17|Problemy
+18|Funkcja
+19|Nie połączono żadnego urządzenia. Uruchom „oglinda lan” i otwórz wyświetlony adres na telefonie, tablecie lub telewizorze.
+20|względem konsensusu
+21|względem poprzedniego przebiegu
+22|Obok siebie
+23|Suwak
+24|Miganie
+25|Różnica
+26|Geometria
+27|zamknij
+28|Znalezione przeglądarki
+29|Nie znaleziono przeglądarki. Podaj ją przez --browser-path chrome=/ścieżka/do/chrome
+30|Skanowanie
+31|{n} stron, {c} typów stron, {r} reprezentantów
+32|pominięto (robots.txt)
+33|Publiczny host bez autoryzacji: tryb ograniczony (maks. {n} stron, przerwa ≥ 1 s). Dla własnej witryny użyj „oglinda claim” lub --authorized.
+34|{n} komórek macierzy ({b} przeglądarek × {g} grup)
+35|macierz zmniejszona do {n} komórek (--max-cells)
+36|Gotowe: {e} błędów, {w} ostrzeżeń, {i} uwag
+37|Raport
+38|przeglądarka nie uruchomiła się: {e}
+39|awaria: {e}
+40|nawigacja nie powiodła się: {e}
+41|strona nie zakończyła startu (warunek „ready” nie został spełniony w {s} s)
+42|zrzut przycięty do {max} px (strona ma {h} px wysokości)
+43|WebGL niedostępny: getContext zwrócił null
+44|przewijanie poziome (dokument {doc} px > widok {vw} px): {c}
+45|obcięty tekst: {x}
+46|{n} celów dotykowych mniejszych niż 24 px: {x}
+47|nie udało się załadować obrazu: {x}
+48|nie udało się załadować czcionki: {x}
+49|główny wątek zablokowany lub wolny: {n} klatek/s
+50|długie zadanie {n} ms (interfejs zablokowany)
+51|strona prawie nie zawiera tekstu
+52|nie udało się zdekodować zrzutu: {e}
+53|zrzut jest jednokolorowy (pusta strona?)
+54|pusty lub jednolity canvas w ({x},{y}) {w}×{h}
+55|{n} elementów o geometrii innej niż konsensus (np. {k} Δ{dx},{dy} {dw}×{dh})
+56|różnica wizualna {p}% względem {ref}
+57|regresja wizualna {p}% względem poprzedniego przebiegu
+58|konsensus
+59|wysokość Δ {d} px
+60|niezabezpieczony kontekst
+61|{b}: {s} selektorów, {d} deklaracji, {a} API, {y} kontroli składni
+62|selektor
+63|deklaracja
+64|@-reguła
+65|API
+66|składnia JS
+67|CSS
+68|uruchamianie…
+69|wysyłanie raportu…
+70|gotowe ✓ ({ok}/{n} stron). Opcjonalnie: wyślij natywne zrzuty.
+71|błąd: {e}
+72|{id}  {n} stron  {p}  reprezentanci: {r}
+73|{n} stron, {c} typów, {r} reprezentantów; pominięto {s} (robots.txt)
+74|Opublikuj dokładnie ten tekst pod adresem {url} : {token} — potem możesz uruchomić pełne skanowanie i agenta LAN dla {origin}.
+75|Agent LAN uruchomiony. Otwórz na testowanym urządzeniu (ta sama sieć):\n{urls}\nPIN: {pin} · {n} stron · raporty trafiają do {dir} · zatrzymanie: Ctrl+C.
+76|widok
+77|schemat kolorów
+78|tryb
+79|przeglądarki znalezione na tym urządzeniu
+80|wykrywa strony i grupuje je według typu
+81|macierz strony × przeglądarki × widoki × tryby → raport
+82|odtwarza report.html z przebiegu
+83|agent dla prawdziwych urządzeń w sieci lokalnej
+84|dowód własności publicznej witryny
+85|co można tu przetestować i co zainstalować, by więcej
+86|autotest na lokalnej witrynie testowej
+87|opcje „run” (nazwy opcji pozostają po angielsku):

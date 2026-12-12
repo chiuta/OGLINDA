@@ -1,0 +1,88 @@
+00|Matice
+01|Typy stránek
+02|Kompatibilita
+03|Skutečná zařízení
+04|Spuštění
+05|chyby
+06|varování
+07|poznámky
+08|buňky
+09|stránky
+10|hledat URL…
+11|vše
+12|jen s problémy
+13|emulováno (orientačně)
+14|bez snímku
+15|stránek
+16|zástupců
+17|Problémy
+18|Funkce
+19|Není připojeno žádné zařízení. Spusťte „oglinda lan“ a otevřete zobrazenou adresu v telefonu, tabletu nebo televizi.
+20|oproti konsenzu
+21|oproti předchozímu spuštění
+22|Vedle sebe
+23|Posuvník
+24|Blikání
+25|Rozdíl
+26|Geometrie
+27|zavřít
+28|Nalezené prohlížeče
+29|Nebyl nalezen žádný prohlížeč. Zadejte ho přes --browser-path chrome=/cesta/k/chrome
+30|Procházení
+31|{n} stránek, {c} typů stránek, {r} zástupců
+32|přeskočeno (robots.txt)
+33|Veřejný hostitel bez oprávnění: omezený režim (nejvýše {n} stránek, prodleva ≥ 1 s). Pro vlastní web použijte „oglinda claim“ nebo --authorized.
+34|{n} buněk matice ({b} prohlížečů × {g} skupin)
+35|matice zmenšena na {n} buněk (--max-cells)
+36|Hotovo: {e} chyb, {w} varování, {i} poznámek
+37|Zpráva
+38|prohlížeč se nespustil: {e}
+39|pád: {e}
+40|navigace selhala: {e}
+41|stránka nedokončila start (podmínka „ready“ nebyla splněna do {s} s)
+42|snímek oříznut na {max} px (stránka je vysoká {h} px)
+43|WebGL není dostupné: getContext vrátil null
+44|vodorovné posouvání (dokument {doc} px > okno {vw} px): {c}
+45|oříznutý text: {x}
+46|{n} dotykových cílů menších než 24 px: {x}
+47|obrázek se nepodařilo načíst: {x}
+48|písmo se nepodařilo načíst: {x}
+49|hlavní vlákno je blokované nebo pomalé: {n} snímků/s
+50|dlouhý úkol {n} ms (rozhraní blokováno)
+51|stránka téměř nemá text
+52|snímek nelze dekódovat: {e}
+53|snímek je jednobarevný (prázdná stránka?)
+54|prázdný nebo jednobarevný canvas na ({x},{y}) {w}×{h}
+55|{n} prvků s geometrií odlišnou od konsenzu (např. {k} Δ{dx},{dy} {dw}×{dh})
+56|vizuální rozdíl {p} % oproti {ref}
+57|vizuální regrese {p} % oproti předchozímu spuštění
+58|konsenzus
+59|výška Δ {d} px
+60|nezabezpečený kontext
+61|{b}: {s} selektorů, {d} deklarací, {a} API, {y} kontrol syntaxe
+62|selektor
+63|deklarace
+64|@-pravidlo
+65|API
+66|syntaxe JS
+67|CSS
+68|spouštění…
+69|odesílání zprávy…
+70|hotovo ✓ ({ok}/{n} stránek). Volitelné: odešlete nativní snímky.
+71|chyba: {e}
+72|{id}  {n} stránek  {p}  zástupci: {r}
+73|{n} stránek, {c} typů, {r} zástupců; {s} přeskočeno (robots.txt)
+74|Zveřejněte přesně tento text na {url} : {token} — poté můžete spustit úplné procházení a agenta LAN pro {origin}.
+75|Agent LAN byl spuštěn. Otevřete na testovaném zařízení (stejná síť):\n{urls}\nPIN: {pin} · {n} stránek · zprávy se ukládají do {dir} · zastavení: Ctrl+C.
+76|okno
+77|barevné schéma
+78|režim
+79|prohlížeče nalezené v tomto zařízení
+80|objeví stránky a seskupí je podle typu
+81|matice stránky × prohlížeče × okna × režimy → zpráva
+82|znovu vytvoří report.html z běhu
+83|agent pro skutečná zařízení v místní síti
+84|důkaz vlastnictví veřejného webu
+85|co lze zde testovat a co nainstalovat pro více
+86|autotest na místním testovacím webu
+87|volby pro „run“ (názvy voleb zůstávají anglicky):

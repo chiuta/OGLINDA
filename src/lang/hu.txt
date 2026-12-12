@@ -1,0 +1,88 @@
+00|Mátrix
+01|Oldaltípusok
+02|Kompatibilitás
+03|Valódi eszközök
+04|Futtatás
+05|hiba
+06|figyelmeztetés
+07|megjegyzés
+08|cella
+09|oldal
+10|URL keresése…
+11|mind
+12|csak problémásak
+13|emulált (tájékoztató)
+14|nincs képernyőkép
+15|oldal
+16|képviselő
+17|Problémák
+18|Funkció
+19|Nincs csatlakoztatott eszköz. Indítsa el az „oglinda lan” parancsot, és nyissa meg a kiírt címet telefonon, táblagépen vagy tévén.
+20|a konszenzushoz képest
+21|az előző futtatáshoz képest
+22|Egymás mellett
+23|Csúszka
+24|Villogtatás
+25|Különbség
+26|Geometria
+27|bezárás
+28|Talált böngészők
+29|Nem található böngésző. Adjon meg egyet: --browser-path chrome=/útvonal/chrome
+30|Bejárás
+31|{n} oldal, {c} oldaltípus, {r} képviselő
+32|kihagyva (robots.txt)
+33|Nyilvános kiszolgáló engedély nélkül: korlátozott mód (legfeljebb {n} oldal, szünet ≥ 1 mp). Saját webhelyéhez használja az „oglinda claim” parancsot vagy a --authorized kapcsolót.
+34|{n} mátrixcella ({b} böngésző × {g} csoport)
+35|a mátrix {n} cellára csökkentve (--max-cells)
+36|Kész: {e} hiba, {w} figyelmeztetés, {i} megjegyzés
+37|Jelentés
+38|a böngésző nem indult el: {e}
+39|összeomlás: {e}
+40|a navigáció sikertelen: {e}
+41|az oldal nem fejezte be az indulást (a „ready” feltétel {s} mp alatt nem teljesült)
+42|a képernyőkép {max} px-nél levágva (az oldal {h} px magas)
+43|a WebGL nem érhető el: a getContext null értéket adott
+44|vízszintes görgetés (dokumentum {doc} px > nézetablak {vw} px): {c}
+45|levágott szöveg: {x}
+46|{n} érintési cél kisebb 24 px-nél: {x}
+47|a kép betöltése sikertelen: {x}
+48|a betűtípus betöltése sikertelen: {x}
+49|a fő szál blokkolt vagy lassú: {n} képkocka/s
+50|hosszú feladat: {n} ms (a felület blokkolt)
+51|az oldalon szinte nincs szöveg
+52|a képernyőkép nem dekódolható: {e}
+53|a képernyőkép egyszínű (üres oldal?)
+54|üres vagy egyszínű vászon itt: ({x},{y}) {w}×{h}
+55|{n} elem geometriája eltér a konszenzustól (pl. {k} Δ{dx},{dy} {dw}×{dh})
+56|{p}% vizuális eltérés a következőhöz képest: {ref}
+57|{p}% vizuális regresszió az előző futtatáshoz képest
+58|konszenzus
+59|magasság Δ {d} px
+60|nem biztonságos környezet
+61|{b}: {s} szelektor, {d} deklaráció, {a} API, {y} szintaxisellenőrzés
+62|szelektor
+63|deklaráció
+64|@-szabály
+65|API
+66|JS-szintaxis
+67|CSS
+68|indítás…
+69|jelentés küldése…
+70|kész ✓ ({ok}/{n} oldal). Opcionális: natív képernyőképek küldése.
+71|hiba: {e}
+72|{id}  {n} oldal  {p}  képviselők: {r}
+73|{n} oldal, {c} típus, {r} képviselő; {s} kihagyva (robots.txt)
+74|Tegye közzé pontosan ezt a szöveget itt: {url} : {token} — ezután teljes bejárást és LAN-ügynököt indíthat itt: {origin}.
+75|LAN-ügynök elindítva. Nyissa meg a tesztelendő eszközön (ugyanazon a hálózaton):\n{urls}\nPIN: {pin} · {n} oldal · a jelentések ide kerülnek: {dir} · leállítás: Ctrl+C.
+76|nézetablak
+77|színséma
+78|mód
+79|az eszközön talált böngészők
+80|oldalak felderítése és típus szerinti csoportosítása
+81|mátrix oldalak × böngészők × nézetablakok × módok → jelentés
+82|report.html újragenerálása egy futtatásból
+83|ügynök valódi eszközökhöz a helyi hálózaton
+84|nyilvános webhely tulajdonjogának igazolása
+85|mit lehet itt tesztelni, és mit telepítsen többhöz
+86|önteszt helyi tesztoldalon
+87|a „run” kapcsolói (a kapcsolók nevei angolul maradnak):

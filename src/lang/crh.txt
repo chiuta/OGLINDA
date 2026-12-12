@@ -1,0 +1,88 @@
+00|Matritsa
+01|Saife türleri
+02|Uyğunlıq
+03|Aqiqiy cihazlar
+04|Çalıştırma
+05|hatalar
+06|ihtarlar
+07|añlatmalar
+08|hücreler
+09|saifeler
+10|URL qıdır…
+11|episi
+12|yalıñız meseleli olğanlar
+13|emulyatsiya (taqribiy)
+14|ekran körüntisi yoq
+15|saife
+16|vekil
+17|Meseleler
+18|Imkân
+19|Bağlı cihaz yoq. «oglinda lan» komandasını başlatıñız ve körsetilgen adresni telefonda, planşetede yaki televizorda açıñız.
+20|mutabaqatqa köre
+21|evelki çalıştırmağa köre
+22|Yan-yanda
+23|Sürgüç
+24|Yanıp-sönüv
+25|Farq
+26|Geometriya
+27|qapat
+28|Tapılğan brauzerler
+29|Brauzer tapılmadı. Birini --browser-path chrome=/yol/chrome ile körsetiñiz
+30|Tarama
+31|{n} saife, {c} saife türü, {r} vekil
+32|atlandı (robots.txt)
+33|İcazetsiz umumiy server: çekli rejim (eñ çoq {n} saife, toqtam ≥ 1 san). Öz saytıñız içün «oglinda claim» yaki --authorized qullanıñız.
+34|{n} matritsa hücresi ({b} brauzer × {g} grup)
+35|matritsa {n} hücrege azaltıldı (--max-cells)
+36|Bitti: {e} hata, {w} ihtar, {i} añlatma
+37|Raport
+38|brauzer başlamadı: {e}
+39|çöküv: {e}
+40|yürüv muvafaqiyetsiz: {e}
+41|saife başlamanı bitirmedi («ready» şartı {s} san içinde yerine kelmedi)
+42|ekran körüntisi {max} px-de kesildi (saife yüksekligi {h} px)
+43|WebGL mevcut degil: getContext null qaytardı
+44|ufqiy kaydırma (vesiqa {doc} px > körüv alanı {vw} px): {c}
+45|kesilgen metin: {x}
+46|24 px-den kiçik {n} tokunuv hedefi: {x}
+47|resim yüklenmedi: {x}
+48|yazı çeşiti yüklenmedi: {x}
+49|baş ip bloklandı yaki yavaş: {n} kadr/san
+50|{n} ms uzun vazife (arayüz bloklandı)
+51|saifede deyerli metin yoq
+52|ekran körüntisi çözülmedi: {e}
+53|ekran körüntisi bir renkli (boş saife?)
+54|({x},{y}) noqtasında boş yaki bir renkli canvas {w}×{h}
+55|geometriyası mutabaqattan farqlı {n} unsur (meselâ {k} Δ{dx},{dy} {dw}×{dh})
+56|{ref} ile közetilgen körünüv farqı: {p}%
+57|evelki çalıştırmağa köre körünüv regressiyası: {p}%
+58|mutabaqat
+59|yükseklik Δ {d} px
+60|emniyetsiz kontekst
+61|{b}: {s} seçici, {d} beyan, {a} API, {y} sintaksis teşkerüvi
+62|seçici
+63|beyan
+64|@-qaide
+65|API
+66|JS sintaksisi
+67|CSS
+68|başlana…
+69|raport yollana…
+70|bitti ✓ ({ok}/{n} saife). İhtiyariy: yerli ekran körüntilerini yollañız.
+71|hata: {e}
+72|{id}  {n} saife  {p}  vekiller: {r}
+73|{n} saife, {c} tür, {r} vekil; {s} atlandı (robots.txt)
+74|Bu metinni tam {url} adresinde neşir etiñiz : {token} — soñra {origin} içün tam tarama ve LAN vekilini çalıştırabilirsiñiz.
+75|LAN vekili başladı. Sınanacaq cihazda açıñız (añlaşqan şebeke):\n{urls}\nPIN: {pin} · {n} saife · raportlar {dir} ğa yazıla · Ctrl+C ile toqtatıñız.
+76|körüv alanı
+77|renk şeması
+78|rejim
+79|bu cihazda tapılğan brauzerler
+80|saifelerni keşif ete ve türge köre toplay
+81|matritsa saifeler × brauzerler × körüv alanları × rejimler → raport
+82|bir çalıştırmadan report.html'ni yañıdan yapa
+83|mahalliy şebekedeki aqiqiy cihazlar içün vekil
+84|umumiy saytnıñ sahiplik isbatı
+85|bu yerde ne sınalıp olğanı ve daha çoq içün ne quruv kerek
+86|mahalliy sınav saytında öz-özünı sına
+87|«run» parametrleri (parametr adları inglizce qala):

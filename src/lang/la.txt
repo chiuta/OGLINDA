@@ -1,0 +1,88 @@
+00|Matrix
+01|Genera paginarum
+02|Convenientia
+03|Instrumenta vera
+04|Cursus
+05|errores
+06|monita
+07|notae
+08|cellae
+09|paginae
+10|quaere URL…
+11|omnia
+12|solum cum difficultatibus
+13|simulatum (approximatum)
+14|sine imagine
+15|paginae
+16|repraesentantes
+17|Difficultates
+18|Facultas
+19|Nullum instrumentum coniunctum est. Incipe «oglinda lan» et aperi inscriptionem monstratam in telephono, tabula vel televisorio.
+20|ad consensum relatum
+21|ad cursum priorem relatum
+22|Iuxta
+23|Cursor
+24|Micatio
+25|Differentia
+26|Geometria
+27|claude
+28|Navigatra inventa
+29|Nullum navigatrum inventum est. Indica unum per --browser-path chrome=/via/ad/chrome
+30|Perscrutatio
+31|{n} paginae, {c} genera paginarum, {r} repraesentantes
+32|praetermissae (robots.txt)
+33|Hospes publicus sine auctoritate: modus limitatus (maxime {n} paginae, mora ≥ 1 s). Pro tuo situ utere «oglinda claim» vel --authorized.
+34|{n} cellae matricis ({b} navigatra × {g} greges)
+35|matrix ad {n} cellas redacta est (--max-cells)
+36|Peractum: {e} errores, {w} monita, {i} notae
+37|Relatio
+38|navigatrum non incepit: {e}
+39|ruina: {e}
+40|navigatio defecit: {e}
+41|pagina initium non perfecit (condicio «ready» intra {s} s non expleta est)
+42|imago ad {max} px praecisa est (pagina {h} px alta est)
+43|WebGL non praesto est: getContext null reddidit
+44|volutatio horizontalis (documentum {doc} px > fenestra {vw} px): {c}
+45|textus praecisus: {x}
+46|{n} scopi tactus minores quam 24 px: {x}
+47|imago non oneratur: {x}
+48|littera non oneratur: {x}
+49|filum principale impeditum vel tardum: {n} tabulae/s
+50|opus longum {n} ms (interfacies impedita)
+51|pagina vix textum habet
+52|imago decodi non potuit: {e}
+53|imago unius coloris est (pagina vacua?)
+54|canvas vacuum vel unicolor ad ({x},{y}) {w}×{h}
+55|{n} elementa geometria a consensu diversa (e.g. {k} Δ{dx},{dy} {dw}×{dh})
+56|differentia visualis {p}% ad {ref} relata
+57|regressio visualis {p}% ad cursum priorem relata
+58|consensus
+59|altitudo Δ {d} px
+60|contextus non securus
+61|{b}: {s} selectores, {d} declarationes, {a} API, {y} syntaxis probationes
+62|selector
+63|declaratio
+64|@-regula
+65|API
+66|syntaxis JS
+67|CSS
+68|incipitur…
+69|relatio mittitur…
+70|peractum ✓ ({ok}/{n} paginae). Si vis: mitte imagines nativas.
+71|error: {e}
+72|{id}  {n} paginae  {p}  repraesentantes: {r}
+73|{n} paginae, {c} genera, {r} repraesentantes; {s} praetermissae (robots.txt)
+74|Hunc textum ipsum publica apud {url} : {token} — deinde perscrutationem plenam et procuratorem LAN pro {origin} incipere potes.
+75|Procurator LAN incepit. Aperi in instrumento probando (eadem rete):\n{urls}\nPIN: {pin} · {n} paginae · relationes in {dir} eunt · siste per Ctrl+C.
+76|fenestra
+77|schema colorum
+78|modus
+79|navigatra in hoc instrumento inventa
+80|paginas detegit et per genus congregat
+81|matrix paginae × navigatra × fenestrae × modi → relatio
+82|report.html ex cursu iterum creat
+83|procurator pro instrumentis veris in rete locali
+84|probatio dominii situs publici
+85|quid hic probari possit et quid instituendum sit ad plura
+86|autoprobatio in situ probationis locali
+87|optiones «run» (nomina optionum Anglice manent):

@@ -1,0 +1,88 @@
+00|Matriz
+01|Tipos de página
+02|Compatibilidad
+03|Dispositivos reales
+04|Ejecución
+05|errores
+06|advertencias
+07|notas
+08|celdas
+09|páginas
+10|buscar URL…
+11|todo
+12|solo con problemas
+13|emulado (orientativo)
+14|sin captura
+15|páginas
+16|representativas
+17|Problemas
+18|Funcionalidad
+19|Ningún dispositivo conectado. Inicia «oglinda lan» y abre la dirección mostrada en un móvil, tableta o televisor.
+20|respecto al consenso
+21|respecto a la ejecución anterior
+22|Lado a lado
+23|Deslizador
+24|Parpadeo
+25|Diferencia
+26|Geometría
+27|cerrar
+28|Navegadores encontrados
+29|No se encontró ningún navegador. Indica uno con --browser-path chrome=/ruta/a/chrome
+30|Rastreo
+31|{n} páginas, {c} tipos de página, {r} representativas
+32|omitidas (robots.txt)
+33|Host público sin autorización: modo limitado (máx. {n} páginas, pausa ≥ 1 s). Usa «oglinda claim» o --authorized para tu propio sitio.
+34|{n} celdas de matriz ({b} navegadores × {g} grupos)
+35|matriz reducida a {n} celdas (--max-cells)
+36|Listo: {e} errores, {w} advertencias, {i} notas
+37|Informe
+38|el navegador no se inició: {e}
+39|fallo: {e}
+40|falló la navegación: {e}
+41|la página no terminó de iniciarse (la condición «ready» no se cumplió en {s} s)
+42|captura recortada a {max} px (la página mide {h} px de alto)
+43|WebGL no disponible: getContext devolvió null
+44|desplazamiento horizontal (documento {doc} px > ventana {vw} px): {c}
+45|texto recortado: {x}
+46|{n} objetivos táctiles menores de 24 px: {x}
+47|no se pudo cargar la imagen: {x}
+48|no se pudo cargar la fuente: {x}
+49|hilo principal bloqueado o lento: {n} fotogramas/s
+50|tarea larga de {n} ms (interfaz bloqueada)
+51|la página casi no tiene texto
+52|no se pudo decodificar la captura: {e}
+53|la captura es de un solo color (¿página en blanco?)
+54|canvas vacío o uniforme en ({x},{y}) {w}×{h}
+55|{n} elementos con geometría distinta del consenso (p. ej. {k} Δ{dx},{dy} {dw}×{dh})
+56|diferencia visual del {p} % respecto a {ref}
+57|regresión visual del {p} % respecto a la ejecución anterior
+58|consenso
+59|altura Δ {d} px
+60|contexto no seguro
+61|{b}: {s} selectores, {d} declaraciones, {a} API, {y} comprobaciones de sintaxis
+62|selector
+63|declaración
+64|regla @
+65|API
+66|sintaxis JS
+67|CSS
+68|iniciando…
+69|enviando el informe…
+70|listo ✓ ({ok}/{n} páginas). Opcional: envía capturas nativas.
+71|error: {e}
+72|{id}  {n} páginas  {p}  representativas: {r}
+73|{n} páginas, {c} tipos, {r} representativas; {s} omitidas (robots.txt)
+74|Publica exactamente este texto en {url} : {token} — después podrás ejecutar un rastreo completo y el agente LAN en {origin}.
+75|Agente LAN iniciado. Abre en el dispositivo a probar (misma red):\n{urls}\nPIN: {pin} · {n} páginas · los informes van a {dir} · detén con Ctrl+C.
+76|viewport
+77|esquema de color
+78|modo
+79|navegadores encontrados en este dispositivo
+80|descubre las páginas y las agrupa por tipo
+81|matriz páginas × navegadores × ventanas × modos → informe
+82|regenera report.html a partir de una ejecución
+83|agente para dispositivos reales de la red local
+84|prueba de propiedad de un sitio público
+85|qué se puede probar aquí y qué instalar para probar más
+86|autoprueba con un sitio de prueba local
+87|opciones de «run» (los nombres de las opciones siguen en inglés):
