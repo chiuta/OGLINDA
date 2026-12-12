@@ -71,7 +71,11 @@ async function proxy(req, res, T) {
   for (const k of ['accept', 'accept-language', 'user-agent', 'content-type', 'range']) if (req.headers[k]) headers[k] = req.headers[k];
   if (req.headers.cookie) headers.cookie = req.headers.cookie.split(/;\s*/).filter((c) => !c.startsWith('og=')).join('; ');
   const hasBody = !['GET', 'HEAD'].includes(req.method);
-  const r = await fetch(new URL(req.url, T.origin), { method: req.method, headers, body: hasBody ? await body(req) : undefined, redirect: 'manual' });
+  // Destinația rămâne MEREU pe originea țintei: „//alt-host/x” sau o cerere în formă absolută („GET http://alt-host/”)
+  // nu trebuie să transforme agentul LAN într-un proxy deschis către alte gazde (inclusiv 127.0.0.1 al acestui calculator).
+  const asked = new URL(req.url, 'http://x'); const dest = new URL(T.origin); dest.pathname = asked.pathname; dest.search = asked.search;
+  if (dest.origin !== T.origin) throw new Error('destination outside the tested site');
+  const r = await fetch(dest, { method: req.method, headers, body: hasBody ? await body(req) : undefined, redirect: 'manual' });
   const out = {};
   for (const [k, v] of r.headers) if (!HOP.has(k.toLowerCase())) out[k] = v;
   if (out.location) out.location = out.location.replace(T.origin, '');

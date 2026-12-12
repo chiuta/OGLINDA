@@ -35,9 +35,10 @@ export function parseViewport(s) {
 
 export const isPrivateHost = (h) => {
   h = h.replace(/^\[|\]$/g, '').toLowerCase();
-  return h === 'localhost' || h.endsWith('.localhost') || h.endsWith('.local') || h.endsWith('.test') ||
-    /^127\./.test(h) || h === '::1' || /^10\./.test(h) || /^192\.168\./.test(h) ||
-    /^172\.(1[6-9]|2\d|3[01])\./.test(h) || /^169\.254\./.test(h) || /^f[cd][0-9a-f]{2}:/.test(h);
+  if (h === 'localhost' || h.endsWith('.localhost') || h.endsWith('.local') || h.endsWith('.test')) return true;
+  // prefixele numerice contează doar pentru adrese IP literale: „10.exemplu.com” sau „127.exemplu.com” sunt gazde publice
+  if (/^\d{1,3}(\.\d{1,3}){3}$/.test(h)) return /^127\./.test(h) || /^10\./.test(h) || /^192\.168\./.test(h) || /^172\.(1[6-9]|2\d|3[01])\./.test(h) || /^169\.254\./.test(h);
+  return h === '::1' || (h.includes(':') && /^f[cd][0-9a-f]{2}:/.test(h));
 };
 
 export const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));

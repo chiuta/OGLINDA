@@ -27,7 +27,7 @@ const HELP_OPTS = `  --preset quick|standard|chaos          (default quick)
 const HELP_CMDS = [['discover', '', 'h_discover'], ['crawl', '<url>', 'h_crawl'], ['run', '<url> [options]', 'h_run'], ['report', '<run-dir>', 'h_report'], ['lan', '<url>', 'h_lan'], ['claim', '<origin>', 'h_claim'], ['doctor', '', 'h_doctor'], ['selftest', '', 'h_selftest']];
 function helpText(lang) {
   const t = tr(lang || 'en'); const rows = HELP_CMDS.map(([c, a, k]) => `  ${('oglinda ' + c + ' ' + a).padEnd(34)} ${t(k)}`).join('\n');
-  return `OGLINDA 0.1.0 — Apache-2.0\n\n${rows}\n\n${t('h_opts')}\n${HELP_OPTS}`;
+  return `OGLINDA 0.1.1 — Apache-2.0\n\n${rows}\n\n${t('h_opts')}\n${HELP_OPTS}`;
 }
 
 export async function main(argv) {

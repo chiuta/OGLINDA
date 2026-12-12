@@ -147,7 +147,7 @@ export async function run(url, o = {}, log = () => {}) {
   const counts = { error: 0, warn: 0, info: 0 };
   for (const c of cells) for (const i of c.issues || []) counts[i.sev]++;
   const data = {
-    meta: { tool: 'OGLINDA 0.1.0', url, date: new Date().toISOString(), lang: o.lang || 'en', args: { preset: o.preset || 'quick', viewports: vps.map((v) => v.id), schemes, modes, langs, browsers: specs.map((s) => s.key) }, machine: machineInfo(), dir: runDir },
+    meta: { tool: 'OGLINDA 0.1.1', url, date: new Date().toISOString(), lang: o.lang || 'en', args: { preset: o.preset || 'quick', viewports: vps.map((v) => v.id), schemes, modes, langs, browsers: specs.map((s) => s.key) }, machine: machineInfo(), dir: runDir },
     browsers: specs.map((s) => ({ key: s.key, name: s.name, family: s.family, version: s.version, emulated: !!s.emulated, variant: s.variant?.desc || null, experimental: s.family === 'gecko' || s.family === 'webkit' })),
     site: { origin: site.origin, pages: site.pages, clusters: site.clusters, reps: site.reps, limited: site.limited, robots: site.robots, thirdParty: site.thirdParty, atrules: site.css.atrules },
     features, devices, cells, counts,

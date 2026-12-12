@@ -1,5 +1,6 @@
 name: CI
 on: [push, pull_request]
+permissions: { contents: read }
 jobs:
   selftest:
     # Only the bundled local fixture (127.0.0.1) is ever tested here: no third-party sites, no hosted service.
@@ -9,7 +10,7 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 24 }
       - name: Install Chrome
-        uses: browser-actions/setup-chrome@v1
+        uses: browser-actions/setup-chrome@c785b87e244131f27c9f19c1a33e2ead956ab7ce # v1.7.3
       - run: node bin/oglinda.mjs selftest
       - run: node test/mock-bidi.mjs
       - run: node test/modes-live.mjs

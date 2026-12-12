@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.1.1 (2026-12-13)
+
+Security audit.
+
+- LAN agent: the reverse proxy is pinned to the tested origin; `//other-host/…` and absolute-form requests (`GET http://other-host/`) no longer reach other hosts (including this computer's own loopback services).
+- `isPrivateHost` treats numeric prefixes as private only for literal IP addresses (`10.example.com` is a public host and needs a claim).
+- CI: minimal `permissions`, third-party action pinned to a commit SHA.
+
 ## 0.1.0 (2026-12-12)
 
 First release.

@@ -1,3 +1,4 @@
+import http from 'node:http';
 // End-to-end self-test against the local fixture (needs at least one Chromium-family browser installed).
 import { readFile, mkdtemp, rm, readdir } from 'node:fs/promises';
 import { tmpdir } from 'node:os';
@@ -76,6 +77,11 @@ export async function selftest(log = console.error) {
       const dev = await readdir(path.join(tmp, 'devices')); const rec = JSON.parse(await readFile(path.join(tmp, 'devices', dev.find((x) => x.endsWith('.json'))), 'utf8'));
       ok(done && rec.pages.length >= 5 && rec.pages.some((p) => p.path === '/overflow' && p.overflowX), `LAN agent: ${rec.pages.length} pages tested through the proxy on a "device", overflow detected on the phone`);
       const bad = await fetch(lan.urls[0].replace(/k=\w+/, 'k=gresit')); ok(bad.status === 403, 'LAN agent: access denied without PIN');
+      // the proxy must stay on the tested origin: "//other-host/x" and absolute-form requests must not reach other hosts
+      const other = http.createServer((q, s2) => s2.end('OTHER-HOST-SECRET')); await new Promise((r2_) => other.listen(0, '127.0.0.1', r2_));
+      const rawGet = (p2) => new Promise((res2) => { http.get({ host: '127.0.0.1', port: lan.port, path: p2, headers: { cookie: `og=${lan.pin}` } }, (r3) => { let t2 = ''; r3.on('data', (c2) => { t2 += c2; }); r3.on('end', () => res2(t2)); }).on('error', () => res2('')); });
+      const esc1 = await rawGet(`//127.0.0.1:${other.address().port}/x`), esc2 = await rawGet(`http://127.0.0.1:${other.address().port}/x`);
+      other.close(); ok(!esc1.includes('OTHER-HOST-SECRET') && !esc2.includes('OTHER-HOST-SECRET'), 'LAN agent: the proxy never leaves the tested origin (//host and absolute-form requests)');
       await pg.close();
     } finally { await b.close(); await lan.close(); }
   } finally { await fx.close(); await rm(tmp, { recursive: true, force: true }); }

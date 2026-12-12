@@ -1,6 +1,6 @@
 {
   "name": "oglinda",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OGLINDA \u2014 clean-room, local-first cross-browser screenshot & compatibility tester (Browsershots-style, runs entirely on your own device).",
   "type": "module",
   "license": "Apache-2.0",
