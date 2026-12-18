@@ -70,3 +70,11 @@ Safari is driven through the local `safaridriver` (classic W3C WebDriver); on Li
 The adapter is covered by a fake-server test (`node test/mock-webdriver.mjs`) but **has not been run on a real Safari**. WebKitGTK 2.52 (Ubuntu 24.04, under `xvfb-run`) is verified with `xvfb-run -a node test/webkit-live.mjs`.
 
 Classic WebDriver has no emulation, so for WebKit the runner only schedules default-mode, light-scheme cells with a desktop viewport of at least 450px (a desktop window cannot be narrower) and no language override, and says how many cells it skipped. Errors thrown while the page is loading are not captured (the hook is installed right after load). Full-page screenshots are scroll-stitched; `position:fixed/sticky` elements are shown once, at the top. Two browsers produce a single, warn-level visual finding because there is no majority to decide which one is wrong.
+
+## Calitate și securitate
+
+Verificări rulate local (18 dec. 2026):
+
+- `npm test` (verificarea traducerilor, simulări BiDi și WebDriver, autotest): toate verificările trec.
+- Verificările `test:live` (browsere reale) nu au fost rulate în mediul de verificare.
+- Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
