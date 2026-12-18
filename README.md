@@ -78,3 +78,8 @@ Verificări rulate local (18 dec. 2026):
 - `npm test` (verificarea traducerilor, simulări BiDi și WebDriver, autotest): toate verificările trec.
 - Verificările `test:live` (browsere reale) nu au fost rulate în mediul de verificare.
 - Raportarea vulnerabilităților: vezi [SECURITY.md](SECURITY.md) (alexio@trom.tf).
+
+## Live test status (2026-12-18, Node 24.24.0, Linux)
+
+- `npm test` (i18n, mock BiDi, mock WebDriver, selftest): all pass.
+- `test:live` with real browsers: `modes-live.mjs` **passes** on Google Chrome 158 (`/usr/bin/google-chrome`: dark scheme, reduced-motion, forced-colors, print). `firefox-live.mjs` and `webkit-live.mjs` **skip** — the sandbox has no Firefox and no WebKitGTK driver (not installable there), so `npm run test:live` as a whole was not run end-to-end. Run it on a machine with Firefox and `webkit2gtk-driver` + `xvfb`.
