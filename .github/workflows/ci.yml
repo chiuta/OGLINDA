@@ -5,6 +5,8 @@ jobs:
   selftest:
     # Only the bundled local fixture (127.0.0.1) is ever tested here: no third-party sites, no hosted service.
     runs-on: ubuntu-26.04
+    env:
+      OGLINDA_NO_SANDBOX: '1' # Ubuntu 26.04 AppArmor blochează sandbox-ul Chromium pe runner; se testează doar fixture-ul local
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
